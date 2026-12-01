@@ -1,0 +1,11 @@
+# Untuk hosting yang docroot-nya folder induk (bukan /public): arahkan semua ke public/
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|vendor|writable|tests|system)(/|$) - [F,L]
+    RewriteRule ^$ public/ [L]
+    RewriteRule (.*) public/$1 [L]
+</IfModule>
+<FilesMatch "^(\.env|\.env\.example|composer\.(json|lock)|spark|preload\.php)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

@@ -1,0 +1,162 @@
+ERROR - 2026-12-01 17:34:48 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'db_disposisi' in C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:210
+Stack trace:
+#0 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(210): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_disposisi', 3306, '', 0)
+#1 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1732): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1752): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Laragon\www\disposisi-app\app\Controllers\Akun.php(20): CodeIgniter\Database\BaseConnection->tableExists('users')
+#6 C:\Laragon\www\disposisi-app\app\Controllers\Akun.php(28): App\Controllers\Akun->sudahInstall()
+#7 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(972): App\Controllers\Akun->masuk()
+#8 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Akun))
+#9 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Laragon\www\disposisi-app\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Laragon\\www\\...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'db_disposisi' in C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:240
+Stack trace:
+#0 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1732): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1752): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Laragon\www\disposisi-app\app\Controllers\Akun.php(20): CodeIgniter\Database\BaseConnection->tableExists('users')
+#5 C:\Laragon\www\disposisi-app\app\Controllers\Akun.php(28): App\Controllers\Akun->sudahInstall()
+#6 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(972): App\Controllers\Akun->masuk()
+#7 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Akun))
+#8 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Laragon\www\disposisi-app\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Laragon\\www\\...')
+#13 {main}
+ERROR - 2026-12-01 17:34:48 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'db_disposisi' in C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:210
+Stack trace:
+#0 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(210): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_disposisi', 3306, '', 0)
+#1 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1732): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1752): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(22): CodeIgniter\Database\BaseConnection->tableExists('users')
+#6 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(40): App\Controllers\Install->sudahTerpasang()
+#7 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(972): App\Controllers\Install->index()
+#8 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Install))
+#9 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Laragon\www\disposisi-app\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Laragon\\www\\...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'db_disposisi' in C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:240
+Stack trace:
+#0 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1732): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1752): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(22): CodeIgniter\Database\BaseConnection->tableExists('users')
+#5 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(40): App\Controllers\Install->sudahTerpasang()
+#6 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(972): App\Controllers\Install->index()
+#7 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Install))
+#8 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Laragon\www\disposisi-app\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Laragon\\www\\...')
+#13 {main}
+ERROR - 2026-12-01 17:34:48 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'db_disposisi' in C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:210
+Stack trace:
+#0 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(210): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_disposisi', 3306, '', 0)
+#1 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(31): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(44): App\Controllers\Install->dbOk()
+#4 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(972): App\Controllers\Install->index()
+#5 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Install))
+#6 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\Laragon\www\disposisi-app\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Laragon\\www\\...')
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'db_disposisi' in C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:240
+Stack trace:
+#0 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(31): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(44): App\Controllers\Install->dbOk()
+#3 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(972): App\Controllers\Install->index()
+#4 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Install))
+#5 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#7 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\Laragon\www\disposisi-app\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Laragon\\www\\...')
+#10 {main}
+ERROR - 2026-12-01 17:34:48 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'db_disposisi' in C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:210
+Stack trace:
+#0 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(210): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_disposisi', 3306, '', 0)
+#1 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Laragon\www\disposisi-app\app\Helpers\app_helper.php(27): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Laragon\www\disposisi-app\app\Views\layouts\auth.php(2): setting('logo')
+#6 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\View\View.php(238): include('C:\\Laragon\\www\\...')
+#7 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+#8 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\View\View.php(254): CodeIgniter\View\View->render('layouts/auth', Array, true)
+#9 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Common.php(1268): CodeIgniter\View\View->render('install/index', Array, true)
+#10 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(43): view('install/index', Array)
+#11 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(972): App\Controllers\Install->index()
+#12 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Install))
+#13 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#15 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\Laragon\www\disposisi-app\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Laragon\\www\\...')
+#18 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'db_disposisi' in C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:240
+Stack trace:
+#0 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Laragon\www\disposisi-app\app\Helpers\app_helper.php(27): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Laragon\www\disposisi-app\app\Views\layouts\auth.php(2): setting('logo')
+#5 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\View\View.php(238): include('C:\\Laragon\\www\\...')
+#6 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+#7 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\View\View.php(254): CodeIgniter\View\View->render('layouts/auth', Array, true)
+#8 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Common.php(1268): CodeIgniter\View\View->render('install/index', Array, true)
+#9 C:\Laragon\www\disposisi-app\app\Controllers\Install.php(43): view('install/index', Array)
+#10 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(972): App\Controllers\Install->index()
+#11 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Install))
+#12 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#14 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\Laragon\www\disposisi-app\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 C:\Laragon\www\disposisi-app\vendor\codeigniter4\framework\system\rewrite.php(44): require_once('C:\\Laragon\\www\\...')
+#17 {main}
+ERROR - 2026-12-01 17:35:26 --> Table 'db_disposisi.pengaturan' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 316.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(316): mysqli->query('SELECT *
+FROM `pengaturan`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `pengaturan`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `pengaturan`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1660): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `pengaturan`', [], false)
+ 5 APPPATH\Helpers\app_helper.php(27): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Views\layouts\auth.php(2): setting('logo')
+ 7 SYSTEMPATH\View\View.php(238): include('C:\\Laragon\\www\\disposisi-app\\app\\Views\\layouts\\auth.php')
+ 8 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 9 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('layouts/auth', [], true)
+10 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('install/index', [], true)
+11 APPPATH\Controllers\Install.php(43): view('install/index', [...])
+12 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Install->index()
+13 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Install))
+14 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+18 SYSTEMPATH\rewrite.php(44): require_once('C:\\Laragon\\www\\disposisi-app\\public\\index.php')
