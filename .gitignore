@@ -57,8 +57,17 @@ Vagrantfile
 /writable/session/*
 !/writable/session/index.html
 
-/writable/uploads/*
-!/writable/uploads/index.html
+/public/writable/session/*
+!/public/writable/session/index.html
+
+/writable/backups/*
+!/writable/backups/index.html
+
+# /writable/uploads/*
+# !/writable/uploads/index.html
+
+# /public/writable/uploads/*
+# !/public/writable/uploads/index.html
 
 /writable/debugbar/*
 !/writable/debugbar/index.html
@@ -123,4 +132,4 @@ _modules/*
 .vscode/
 
 /results/
-/phpunit.xml
+/phpunit*.xml
